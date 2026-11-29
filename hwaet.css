@@ -19,12 +19,23 @@ position: sticky;
 bottom: 0;
 }
 ol#headlines-container {
-list-style-type: none;
-margin: 0 0 5em 0;
+list-style-type: circle;
+margin: 0 0 0em 0;
 padding: 0;
+}
+ol#headlines-container li:has(a:link) {
+list-style-type: disc;
 }
 ol#headlines-container li {
 line-height: 140%;
+}
+.sidebar {
+padding: 1em;
+}
+.sidebar ol {
+margin: 0;
+padding: 0;
+list-style-type: none;
 }
 h1 {
 margin-bottom: 4em;
