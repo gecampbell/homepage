@@ -1,3 +1,3 @@
-# glen-campbell.com (and others)
-Renamed 1/24/2026
-new
+# broadpool.com
+
+A simple home page with a clock and sports headlines.
